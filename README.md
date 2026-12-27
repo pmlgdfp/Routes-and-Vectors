@@ -6,6 +6,14 @@ Route with times, vectors and directs on the map.
 
 ![Routes and Vectors](images/route.png)
 
+## Install and use, in short
+
+1. Download [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Routes-and-Vectors.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. Click the aircraft type (for example `A320`) in the label.
+
+## Introduction
+
 ### What it is
 
 **Routes and Vectors** draws the route of the flight with the time at each point, and lets you give headings and directs with the mouse.
@@ -99,7 +107,7 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 2. Release on the point. With <kbd>Alt</kbd> pressed it always gives a heading.
 
 > [!NOTE]
-> Vectors only work on the flights that you have assumed.
+> Vectors only work on the flights that you have assumed. With a given heading, the label shows a small square in place of the next point (project **Radar-Labels**).
 
 ## If something goes wrong
 

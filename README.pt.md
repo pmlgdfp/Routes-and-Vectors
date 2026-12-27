@@ -6,6 +6,14 @@ Rota com horas, vetores e diretos no mapa.
 
 ![Routes and Vectors](images/route.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Routes-and-Vectors.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. Clica no tipo de avião (por exemplo `A320`) na etiqueta.
+
+## Introdução
+
 ### O que é
 
 O **Routes and Vectors** desenha a rota do voo com a hora em cada ponto e deixa dar proas e diretos com o rato.
@@ -99,7 +107,7 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 2. Larga em cima do ponto. Com <kbd>Alt</kbd> carregado dá sempre proa.
 
 > [!NOTE]
-> Os vetores só funcionam nos voos que assumiste.
+> Os vetores só funcionam nos voos que assumiste. Com uma proa dada, a etiqueta mostra um quadrado pequeno no lugar do ponto seguinte (projeto **Radar-Labels**).
 
 ## Se algo correr mal
 
