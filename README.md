@@ -2,13 +2,15 @@
 
 Route with times, vectors and directs on the map.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Routes-and-Vectors-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest) · [Manual in PDF](manual/Routes-and-Vectors-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Routes-and-Vectors/total?label=downloads)
 
 ![Routes and Vectors](images/route.png)
 
 ## Install and use, in short
 
-1. Download [`Routes-and-Vectors-Quick.exe`](download/Routes-and-Vectors-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Routes-and-Vectors-Quick.exe`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. Click the aircraft type (for example `A320`) in the label.
 
@@ -33,14 +35,14 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Routes-and-Vectors-Quick.exe`](download/Routes-and-Vectors-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Routes-and-Vectors.zip`](download/Routes-and-Vectors.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Routes-and-Vectors.dll`](download/Routes-and-Vectors.dll?raw=true) | Only the plug-in. |
+| [`Routes-and-Vectors-Quick.exe`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Routes-and-Vectors-Setup.exe`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Routes-and-Vectors.zip`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Routes-and-Vectors.dll`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors.dll) | Only the plug-in. |
 
 ### The quick way
 

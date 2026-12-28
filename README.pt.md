@@ -2,13 +2,15 @@
 
 Rota com horas, vetores e diretos no mapa.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Routes-and-Vectors-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest) · [Manual em PDF](manual/Routes-and-Vectors-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Routes-and-Vectors/total?label=downloads)
 
 ![Routes and Vectors](images/route.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Routes-and-Vectors-Quick.exe`](download/Routes-and-Vectors-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Routes-and-Vectors-Quick.exe`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. Clica no tipo de avião (por exemplo `A320`) na etiqueta.
 
@@ -33,14 +35,14 @@ O **Routes and Vectors** desenha a rota do voo com a hora em cada ponto e deixa 
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Routes-and-Vectors-Quick.exe`](download/Routes-and-Vectors-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Routes-and-Vectors.zip`](download/Routes-and-Vectors.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Routes-and-Vectors.dll`](download/Routes-and-Vectors.dll?raw=true) | Só o plugin. |
+| [`Routes-and-Vectors-Quick.exe`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Routes-and-Vectors-Setup.exe`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Routes-and-Vectors.zip`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Routes-and-Vectors.dll`](https://github.com/pmlgdfp/Routes-and-Vectors/releases/latest/download/Routes-and-Vectors.dll) | Só o plugin. |
 
 ### Rápido
 
