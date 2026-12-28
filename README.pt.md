@@ -8,9 +8,11 @@ Rota com horas, vetores e diretos no mapa.
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
-2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Routes-and-Vectors.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+1. Descarrega [`Routes-and-Vectors-Quick.exe`](download/Routes-and-Vectors-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+2. Abre o EuroScope: já está ligado.
 3. Clica no tipo de avião (por exemplo `A320`) na etiqueta.
+
+Também há o instalador normal, o `.zip` e os ficheiros soltos: está tudo em [Instalar](#instalar).
 
 ## Introdução
 
@@ -35,16 +37,26 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true) | Instalador. É a maneira mais fácil. |
+| [`Routes-and-Vectors-Quick.exe`](download/Routes-and-Vectors-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Routes-and-Vectors-Setup.exe`](download/Routes-and-Vectors-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
 | [`Routes-and-Vectors.zip`](download/Routes-and-Vectors.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
 | [`Routes-and-Vectors.dll`](download/Routes-and-Vectors.dll?raw=true) | Só o plugin. |
 
-### Com o instalador
+### Rápido
 
 1. Fecha o EuroScope.
-2. Abre **Routes-and-Vectors-Setup.exe**. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
+2. Dá dois cliques em **Routes-and-Vectors-Quick.exe** e aceita o pedido de permissão do Windows. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
+3. Quando disser **Feito**, abre o EuroScope: o **Routes and Vectors** já está ligado em todos os perfis do pacote da tua vACC.
+
+> [!TIP]
+> Para tirar, abre outra vez o **Routes-and-Vectors-Quick.exe** e responde **Sim**. Se a vACC mandar um pacote novo e a ferramenta deixar de aparecer, abre-o também: volta a ligá-la.
+
+### Normal, com o instalador
+
+1. Fecha o EuroScope.
+2. Abre **Routes-and-Vectors-Setup.exe**.
 3. Escolhe a pasta **Plugins** do pacote da tua vACC, dentro da pasta do EuroScope (por exemplo, `EuroScope\LPPC\Plugins`).
-4. Carrega em **Install** e espera pelo fim.
+4. Carrega em **Install** e espera pelo fim. Depois liga o plugin no EuroScope, como está mais abaixo.
 
 ### À mão
 
@@ -52,6 +64,8 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 2. Copia **Routes-and-Vectors.dll** para a pasta **Plugins** do pacote da tua vACC. Não mudes o nome do ficheiro: é o nome que diz ao plugin que parte tem de ligar.
 
 ### Ligar o plugin no EuroScope
+
+Só no modo normal e à mão. O rápido já faz isto.
 
 1. Abre o EuroScope e carrega em **OTHER SET** e depois em **Plug-ins...**
 2. Carrega em **Load** e escolhe **Routes-and-Vectors.dll**.
@@ -63,9 +77,9 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 ### Atualizar e tirar
 
-**Atualizar:** fecha o EuroScope e instala por cima, ou troca o **Routes-and-Vectors.dll** pelo novo. As posições das janelas ficam guardadas.
+**Atualizar:** abre o **Routes-and-Vectors-Quick.exe** da versão nova, ou fecha o EuroScope e instala por cima. As posições das janelas ficam guardadas.
 
-**Tirar:** em **OTHER SET** > **Plug-ins...**, escolhe **Routes and Vectors**, carrega em **Unload** e apaga o ficheiro. O EuroScope volta a ficar como estava: nenhum ficheiro dele é mudado.
+**Tirar:** abre o **Routes-and-Vectors-Quick.exe** outra vez e responde **Sim**. À mão: em **OTHER SET** > **Plug-ins...**, escolhe **Routes and Vectors**, carrega em **Unload** e apaga o ficheiro. O EuroScope volta a ficar como estava.
 
 ## A janela
 
@@ -127,6 +141,8 @@ Para compilar: Python 3 com `pip install ziglang`, o ficheiro `EuroScopePlugIn.h
 ```
 bash src/build.sh Routes-and-Vectors
 ```
+
+Os instaladores estão em [`installer`](installer) (NSIS). O [`plugon.cpp`](installer/plugon.cpp) é o que liga os plugins nos perfis do EuroScope.
 
 ## Licença
 
